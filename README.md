@@ -3,7 +3,7 @@
 Este proyecto es un **sistema de votaciones inspirado en las votaciones de To Be Hero X**.  
 Fue desarrollado por diversión, por lo que algunos aspectos como **validaciones y autenticación son básicos**.
 
-> [NOTE!]
+> [!NOTE]
 > Este sistema está enlazado a la Base de Datos de este [repositorio](https://github.com/gersonvidal/voting-system-database-tbhx). 
 > Es decir, las configuraciones para conectarse están ligadas a las propuestas en ese repositorio.
 
